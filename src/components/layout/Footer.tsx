@@ -7,10 +7,10 @@ export default function Footer() {
       style={{ borderColor: "rgba(255,255,255,0.06)" }}
     >
       <p className="font-mono text-xs text-subtle">
-        © 2025 · Built with craft, not templates
+        © {new Date().getFullYear()} · Built with craft, not templates
       </p>
       <p className="font-mono text-xs text-subtle">
-        PM Portfolio · {siteConfig.location}
+        {siteConfig.name} · {siteConfig.location}
       </p>
     </footer>
   );

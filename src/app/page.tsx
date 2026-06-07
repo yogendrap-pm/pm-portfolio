@@ -1,5 +1,4 @@
 import Loader from "@/components/ui/Loader";
-import Cursor from "@/components/ui/Cursor";
 import Navbar from "@/components/layout/Navbar";
 import Hero from "@/components/sections/Hero";
 import MarqueeTicker from "@/components/ui/MarqueeTicker";
@@ -18,7 +17,6 @@ export default function Home() {
   return (
     <>
       <Loader />
-      <Cursor />
       <Navbar />
       <main>
         <Hero />

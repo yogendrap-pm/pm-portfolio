@@ -2,10 +2,13 @@ export const siteConfig = {
   name: "Yogendra's Portfolio",
   title: "Yogendra's Portfolio — Product Manager | Fintech & Lending",
   email: "yogendrayp1108@gmail.com",
-  linkedin: "https://linkedin.com/in/yourname",
-  github: "https://github.com/yourname",
-  twitter: "https://twitter.com/yourname",
-  substack: "https://yourname.substack.com",
+  // TODO(yogendra): add your LinkedIn URL e.g. https://linkedin.com/in/your-handle
+  linkedin: "",
+  github: "https://github.com/yogendrap-pm",
+  // TODO(yogendra): add Twitter/X URL or leave empty string to keep icon hidden
+  twitter: "",
+  // TODO(yogendra): add Substack URL or leave empty string to keep icon hidden
+  substack: "",
   location: "Mumbai, India",
   available: true,
 };
@@ -48,9 +51,24 @@ export const caseStudies = [
       "Reducing loan turnaround time from 5 days to 10 minutes through intelligent automation and API orchestration.",
     icon: "⚡",
     metrics: [
-      { value: "10 min", key: "TAT (from 5 days)" },
-      { value: "98%", key: "Automation Rate" },
-      { value: "3.2×", key: "Volume Growth" },
+      {
+        value: "10 min",
+        key: "TAT (from 5 days)",
+        // TODO(yogendra): confirm baseline TAT, exact timeframe measured, and your specific contribution vs team
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
+      {
+        value: "98%",
+        key: "Automation Rate",
+        // TODO(yogendra): confirm measurement methodology and timeframe
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
+      {
+        value: "3.2×",
+        key: "Volume Growth",
+        // TODO(yogendra): confirm over what period and attribution
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
     ],
     sections: {
       problem:
@@ -72,12 +90,29 @@ export const caseStudies = [
     label: "Case Study 02 · AI × Fintech",
     title: "AI Repayment Schedule Generator",
     tagline:
-      "Using Claude API to dynamically generate personalized repayment plans based on borrower cash flow patterns and lender constraints.",
+      "Using Claude API to dynamically generate personalised repayment plans based on borrower cash flow patterns and lender constraints.",
     icon: "🤖",
     metrics: [
-      { value: "60%", key: "Reduced Defaults" },
-      { value: "4 min", key: "Schedule Gen Time" },
-      { value: "92%", key: "Borrower Acceptance" },
+      {
+        value: "60%",
+        key: "Reduced Defaults",
+        // TODO(yogendra): confirm baseline default rate, measurement period, attribution
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
+      {
+        // TODO(yogendra): METRIC CONTRADICTION — this card says "4 min"; the Projects section description
+        // says "under 10 seconds". Confirm the correct value and update both locations.
+        // See CHANGES_NEEDED.md for full context.
+        value: "4 min",
+        key: "Schedule Gen Time",
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
+      {
+        value: "92%",
+        key: "Borrower Acceptance",
+        // TODO(yogendra): confirm measurement methodology, sample size, timeframe
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
     ],
     sections: {
       problem:
@@ -99,16 +134,31 @@ export const caseStudies = [
     label: "Case Study 03 · Partnership Platform",
     title: "Lender Partnership OS",
     tagline:
-      "Building a self-serve integration layer that scaled from 5 to 40+ lender partners without proportional engineering effort.",
+      "Building a self-serve integration layer that scaled lender partnerships without proportional engineering effort.",
     icon: "🏦",
     metrics: [
-      { value: "40+", key: "Active Lenders" },
-      { value: "14 days", key: "Onboarding (from 60)" },
-      { value: "85%", key: "Eng Time Saved" },
+      {
+        value: "40+",
+        key: "Active Lenders",
+        // TODO(yogendra): clarify — platform-level count, not solely your individual contribution
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
+      {
+        value: "14 days",
+        key: "Onboarding (from 60)",
+        // TODO(yogendra): confirm baseline, timeframe, and your specific contribution
+        _meta: { baseline: "60 days", timeframe: "TODO", note: "TODO" },
+      },
+      {
+        value: "85%",
+        key: "Eng Time Saved",
+        // TODO(yogendra): confirm measurement methodology
+        _meta: { baseline: "TODO", timeframe: "TODO", note: "TODO" },
+      },
     ],
     sections: {
       problem:
-        "Each new lender onboarding took 60 days and 2 engineers. At 5 lenders we were barely surviving. To hit our ₹500Cr disbursement target we needed 40+. The math didn't work.",
+        "Each new lender onboarding took 60 days and 2 engineers. At 5 lenders we were barely surviving. To hit our disbursement target we needed 40+. The math didn't work.",
       constraints:
         "Every lender had different: API schemas, auth mechanisms, rate limits, eligibility criteria, and documentation quality. Some had no APIs at all — email-based workflows only.",
       thinking:
@@ -131,6 +181,7 @@ export const artifacts = [
     desc: "Product Requirements Document for the Straight-Through Processing loan engine. Includes system design, API contracts, and acceptance criteria.",
     icon: "📋",
     color: "primary",
+    // TODO(yogendra): replace preview text with your actual PRD content, or upload /public/artifacts/stp-prd.pdf
     preview: `PRODUCT REQUIREMENTS DOCUMENT
 STP Loan Processing Engine v1.0
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -142,7 +193,7 @@ straight-through processing for eligible applicants.
 OBJECTIVES
 • Automate 80%+ of loan decisioning
 • Reduce manual touchpoints from 12 to ≤2
-• API-first design for 40+ lender integrations
+• API-first design for lender integrations
 
 API CONTRACT
 POST /v1/applications
@@ -166,6 +217,7 @@ ACCEPTANCE CRITERIA
     desc: "Business Requirements Document for the config-driven lender onboarding platform. Covers all 6 integration event types.",
     icon: "📊",
     color: "accent",
+    // TODO(yogendra): replace preview text with your actual BRD content, or upload /public/artifacts/lender-brd.pdf
     preview: `BUSINESS REQUIREMENTS DOCUMENT
 Lender Integration Platform
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -177,7 +229,7 @@ Target: 40+ lenders in 12 months. Math doesn't work.
 SUCCESS METRICS
 • Onboarding time: 60 days → 14 days
 • Engineering hours: 160hrs → 24hrs per lender
-• Active lenders: 5 → 40+
+• Active lenders: growing portfolio
 
 6 INTEGRATION EVENT TYPES
 1. Eligibility Check
@@ -201,6 +253,7 @@ CORE REQUIREMENTS
     desc: "System architecture for the Claude API integration. Shows prompt pipeline, validation layer, and fallback mechanisms.",
     icon: "🏗️",
     color: "gold",
+    // TODO(yogendra): replace preview with your actual architecture diagram or upload /public/artifacts/ai-arch.pdf
     preview: `SYSTEM ARCHITECTURE
 AI Repayment Schedule Generator
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -271,6 +324,7 @@ North Star: Net Disbursement Volume (₹)
     desc: "Product spec for the eligibility rule configuration tool used by partnership managers.",
     icon: "📋",
     color: "primary",
+    // TODO(yogendra): replace preview with your actual PRD content
     preview: `PRODUCT REQUIREMENTS DOCUMENT
 No-Code Eligibility Rule Builder
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -311,25 +365,26 @@ RULE SCHEMA
     id: "res1",
     type: "Research",
     name: "SME Borrower User Research",
-    desc: "24 depth interviews with SME owners on their lending experience. Core insight: trust, not speed, drives decisions.",
+    desc: "Depth interviews with SME owners on their lending experience. Core insight: trust, not speed, drives decisions.",
     icon: "🔬",
     color: "accent",
+    // TODO(yogendra): replace preview with your actual research synthesis
     preview: `USER RESEARCH SYNTHESIS
 SME Lending Experience Study
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 METHODOLOGY
-24 depth interviews | 8 cities | 3 loan types
+Depth interviews across loan types
 
 TOP INSIGHT
-Borrowers do NOT optimize for lowest rate.
-They optimize for:
+Borrowers do NOT optimise for lowest rate.
+They optimise for:
 TRUST → SPEED → AMOUNT → RATE
 
 KEY FINDINGS
 
 1. "Bank ke chakkar" = #1 pain point
-   Avg. 3.2 branch visits per application.
+   Multiple branch visits per application.
 
 2. Rejection without explanation = permanent
    trust loss. "They just said no. I don't
@@ -354,7 +409,7 @@ export const frameworks = [
     number: "01",
     icon: "🎯",
     title: "LEVER Framework",
-    desc: "My prioritization model for fintech products. Cuts through regulatory pressure vs. user needs vs. business goals.",
+    desc: "My prioritisation model for fintech products. Cuts through regulatory pressure vs. user needs vs. business goals.",
     steps: [
       { label: "L", text: "Legal & Regulatory Floor — what's non-negotiable" },
       { label: "E", text: "Economic Impact — revenue or cost implication" },
@@ -401,24 +456,57 @@ export const frameworks = [
   },
 ];
 
-export const skills = [
-  { name: "Product Strategy", pct: 95 },
-  { name: "API Design & Systems", pct: 88 },
-  { name: "Lending & Fintech Domain", pct: 92 },
-  { name: "Data Analysis & SQL", pct: 80 },
-  { name: "AI / LLM Product", pct: 78 },
-  { name: "Stakeholder Management", pct: 90 },
-  { name: "User Research", pct: 82 },
-  { name: "Figma / Prototyping", pct: 72 },
+// Skill groups — no self-rated percentages
+export const skillGroups = [
+  {
+    group: "Product & Strategy",
+    skills: [
+      "Product Strategy & Roadmapping",
+      "Stakeholder Management",
+      "User Research & Discovery",
+      "Prioritisation Frameworks",
+    ],
+  },
+  {
+    group: "Technical",
+    skills: [
+      "API Design & System Architecture",
+      "Data Analysis & SQL",
+      "AI / LLM Product Design",
+      "OCR & Document Pipelines",
+    ],
+  },
+  {
+    group: "Fintech Domain",
+    skills: [
+      "Co-lending & Lender Partnerships",
+      "Credit Lifecycle Management",
+      "Regulatory Compliance (RBI)",
+      "KYC / e-Sign Workflows",
+    ],
+  },
+  {
+    group: "Execution & Tools",
+    skills: [
+      "Figma & Prototyping",
+      "Prompt Engineering",
+      "Jira / Linear / Notion",
+      "Metabase / Analytics",
+    ],
+  },
 ];
 
 export const projects = [
   {
     tag: "AI Tool · Homeville Group",
     title: "AI Repayment Schedule Generator",
+    // TODO(yogendra): METRIC CONTRADICTION — this desc says "under 10 seconds";
+    // the case study card (ai-repayment metrics) says "4 min". Confirm correct value.
+    // See CHANGES_NEEDED.md for full context.
     desc: "Designed and shipped an AI tool using Claude API + prompt engineering to auto-generate loan repayment schedules. Reduced schedule creation time from 20+ minutes to under 10 seconds for operations teams.",
     stack: ["Claude API", "Prompt Engineering", "Fintech", "Ops Tooling"],
     artifactLink: "#artifacts",
+    caseStudyLink: "/case-studies/ai-repayment",
   },
   {
     tag: "Platform · Homeville Group",
@@ -426,6 +514,7 @@ export const projects = [
     desc: "Architected a Straight Through Processing pipeline that automated credit decisioning end-to-end — from bureau checks to offer generation — reducing approval TAT to ~10 minutes.",
     stack: ["STP", "API Orchestration", "Credit Decisioning", "Co-lending"],
     artifactLink: "#artifacts",
+    caseStudyLink: "/case-studies/stp",
   },
   {
     tag: "Integration · Western Capital",
@@ -439,7 +528,8 @@ export const projects = [
     title: "Warrior Gym Management App",
     desc: "Built a full-stack gym management web app with JWT auth, member management, attendance tracking, lead-to-member pipeline, and a real-time analytics dashboard. Deployed on Vercel + Render.",
     stack: ["React 19", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT", "Recharts"],
-    demoLink: "https://vercel.com",
+    // TODO(yogendra): replace with real Vercel URL for Warrior Gym app
+    demoLink: "",
   },
 ];
 
@@ -449,5 +539,5 @@ export const interests = [
   { icon: "🏃", label: "Distance running" },
   { icon: "✍️", label: "Writing about fintech" },
   { icon: "🎙️", label: "System design podcasts" },
-  { icon: "🌏", label: "Traveling to understand markets" },
+  { icon: "🌏", label: "Travelling to understand markets" },
 ];

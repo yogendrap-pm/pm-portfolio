@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { motion, useInView, useAnimation } from "framer-motion";
+import { motion, useInView, useAnimation, useReducedMotion } from "framer-motion";
 
 interface RevealProps {
   children: React.ReactNode;
@@ -19,10 +19,15 @@ export default function Reveal({
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
   const controls = useAnimation();
+  const shouldReduce = useReducedMotion();
 
   useEffect(() => {
     if (inView) controls.start("visible");
   }, [inView, controls]);
+
+  if (shouldReduce) {
+    return <div ref={ref} className={className}>{children}</div>;
+  }
 
   return (
     <motion.div

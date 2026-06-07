@@ -48,32 +48,42 @@ export default function Navbar() {
         ))}
       </div>
 
-      <a
-        href={`mailto:${siteConfig.email}`}
-        className="hidden md:inline-flex items-center gap-2 text-primary border text-sm font-medium px-5 py-2 rounded-lg transition-all duration-200 hover:bg-primary hover:text-white"
-        style={{
-          background: "rgba(99,102,241,0.1)",
-          borderColor: "rgba(99,102,241,0.3)",
-        }}
-      >
-        Hire Me →
-      </a>
+      <div className="hidden md:flex items-center gap-3">
+        {/* TODO(yogendra): drop your CV PDF at /public/cv.pdf to activate this button */}
+        <a
+          href="/cv.pdf"
+          download
+          className="inline-flex items-center gap-1.5 text-xs font-medium px-4 py-2 rounded-lg transition-all duration-200 hover:opacity-80"
+          style={{
+            background: "rgba(255,255,255,0.06)",
+            border: "1px solid rgba(255,255,255,0.1)",
+            color: "#94A3B8",
+          }}
+          aria-label="Download CV (PDF)"
+        >
+          ↓ CV
+        </a>
+        <a
+          href={`mailto:${siteConfig.email}`}
+          className="inline-flex items-center gap-2 text-primary border text-sm font-medium px-5 py-2 rounded-lg transition-all duration-200 hover:bg-primary hover:text-white"
+          style={{
+            background: "rgba(99,102,241,0.1)",
+            borderColor: "rgba(99,102,241,0.3)",
+          }}
+        >
+          Hire Me →
+        </a>
+      </div>
 
       {/* Mobile burger */}
       <button
         className="md:hidden flex flex-col gap-1.5 p-2"
         onClick={() => setMenuOpen(!menuOpen)}
-        aria-label="Toggle menu"
+        aria-label="Toggle navigation menu"
       >
-        <span
-          className={`w-5 h-px bg-white transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`}
-        />
-        <span
-          className={`w-5 h-px bg-white transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`}
-        />
-        <span
-          className={`w-5 h-px bg-white transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`}
-        />
+        <span className={`w-5 h-px bg-white transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
+        <span className={`w-5 h-px bg-white transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`} />
+        <span className={`w-5 h-px bg-white transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
       </button>
 
       {/* Mobile menu */}
@@ -96,8 +106,16 @@ export default function Navbar() {
             </a>
           ))}
           <a
+            href="/cv.pdf"
+            download
+            className="text-subtle text-sm font-medium"
+            aria-label="Download CV (PDF)"
+          >
+            ↓ Download CV
+          </a>
+          <a
             href={`mailto:${siteConfig.email}`}
-            className="text-primary text-sm font-medium mt-2"
+            className="text-primary text-sm font-medium"
           >
             Hire Me →
           </a>
